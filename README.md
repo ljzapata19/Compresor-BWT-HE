@@ -92,7 +92,7 @@ fc archivo.txt archivo_descomprimido.txt
 Comparando archivos archivo.txt y ARCHIVO_DESCOMPRIMIDO.TXT
 FC: no se han encontrado diferencias
 
-##Autores
+## Autores
 Grupo 7:
 - Rocio Heredia
 - Francisco Tejada
