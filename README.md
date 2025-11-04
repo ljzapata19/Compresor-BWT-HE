@@ -34,20 +34,6 @@ python main.py comprimir archivo_entrada.txt archivo_comprimido.bwt.huff
 ```bash
 python main.py descomprimir archivo_comprimido.bwt.huff archivo_descomprimido.txt
 ```
-## Estructura del Proyecto
-bwt-huffman-compressor/
-├── ejemplos/       #Carpeta con archivos .txt
-│   ├── ...
-├── src/
-│   ├── compressor.py      # Módulo de compresión
-│   ├── decompressor.py    # Módulo de descompresión
-│   └── utils.py           # Utilidades BWT y manejo de bits
-├── archivo.txt 
-├── archivo_comprimido.bwt.huff
-├── archivo_descomprimido.txt
-├── main.py               # Programa principal
-└── README.md
-
 ## Ejemplo Práctico
 ```bash
 # Comprimir
