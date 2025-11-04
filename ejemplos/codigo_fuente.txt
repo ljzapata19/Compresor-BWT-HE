@@ -1,0 +1,81 @@
+#!/usr/bin/env python3
+"""
+Ejemplo de código Python para compresión
+"""
+
+import math
+import sys
+from typing import List, Dict, Optional
+
+class DataProcessor:
+    """Procesa datos de entrada y genera estadísticas."""
+    
+    def __init__(self, data: List[float]):
+        self.data = data
+        self.mean: Optional[float] = None
+        self.std_dev: Optional[float] = None
+    
+    def calculate_mean(self) -> float:
+        """Calcula la media de los datos."""
+        if not self.data:
+            return 0.0
+        self.mean = sum(self.data) / len(self.data)
+        return self.mean
+    
+    def calculate_std_dev(self) -> float:
+        """Calcula la desviación estándar."""
+        if self.mean is None:
+            self.calculate_mean()
+        
+        variance = sum((x - self.mean) ** 2 for x in self.data) / len(self.data)
+        self.std_dev = math.sqrt(variance)
+        return self.std_dev
+    
+    def get_statistics(self) -> Dict[str, float]:
+        """Retorna un diccionario con las estadísticas."""
+        return {
+            "mean": self.calculate_mean(),
+            "std_dev": self.calculate_std_dev(),
+            "min": min(self.data),
+            "max": max(self.data),
+            "count": len(self.data)
+        }
+
+def fibonacci(n: int) -> int:
+    """
+    Calcula el n-ésimo número de Fibonacci.
+    
+    Args:
+        n: Posición en la secuencia de Fibonacci
+        
+    Returns:
+        El n-ésimo número de Fibonacci
+    """
+    if n <= 1:
+        return n
+    a, b = 0, 1
+    for _ in range(2, n + 1):
+        a, b = b, a + b
+    return b
+
+def main():
+    """Función principal del programa."""
+    # Datos de ejemplo
+    sample_data = [23.5, 45.2, 12.8, 78.9, 34.1, 56.7, 89.3, 67.4]
+    
+    # Procesar datos
+    processor = DataProcessor(sample_data)
+    stats = processor.get_statistics()
+    
+    # Mostrar resultados
+    print("=== ESTADÍSTICAS DE DATOS ===")
+    for key, value in stats.items():
+        print(f"{key}: {value:.2f}")
+    
+    # Secuencia de Fibonacci
+    print("\n=== SECUENCIA FIBONACCI ===")
+    for i in range(10):
+        print(f"F({i}) = {fibonacci(i)}")
+
+if __name__ == "__main__":
+    main()

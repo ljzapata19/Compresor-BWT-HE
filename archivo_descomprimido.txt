@@ -1,0 +1,98 @@
+La computación ha evolucionado a un ritmo sorprendente desde mediados del siglo XX.  
+En sus inicios, las computadoras ocupaban habitaciones enteras y funcionaban con válvulas de vacío.  
+Eran máquinas costosas, lentas y accesibles solo para gobiernos y grandes instituciones.  
+Con el tiempo, la invención del transistor y luego del microprocesador permitió reducir su tamaño y aumentar su potencia.  
+Hoy en día, incluso un teléfono móvil tiene más capacidad de procesamiento que aquellas primeras computadoras.  
+
+Uno de los conceptos fundamentales en computación es el sistema binario.  
+A diferencia del sistema decimal, que utiliza diez dígitos, el sistema binario solo emplea dos: 0 y 1.  
+Con estas dos cifras, las computadoras representan números, textos, imágenes y sonidos.  
+Cada 0 o 1 se llama bit, y ocho bits forman un byte.  
+A partir de ahí, se construyen unidades mayores como kilobytes, megabytes, gigabytes y terabytes.  
+
+Los sistemas operativos son otro componente esencial.  
+Son el software que permite que las aplicaciones funcionen y que el usuario interactúe con el hardware.  
+Entre los más conocidos se encuentran Windows, Linux y macOS.  
+Linux, en particular, es famoso por ser libre y de código abierto, lo que permite a los usuarios modificarlo y adaptarlo a sus necesidades.  
+Muchos servidores en internet funcionan con alguna distribución de Linux.  
+
+En el mundo de la programación, existen numerosos lenguajes diseñados para diferentes propósitos.  
+Python es apreciado por su simplicidad y legibilidad, ideal para principiantes y proyectos de inteligencia artificial.  
+C y C++ ofrecen gran control sobre el hardware y se utilizan en sistemas operativos y videojuegos.  
+Java es popular por su portabilidad, gracias al lema “escribe una vez, ejecuta en cualquier lugar”.  
+Cada lenguaje tiene sus ventajas y se elige según el tipo de proyecto.  
+
+Las redes de computadoras permiten la comunicación entre dispositivos.  
+Internet es la red más grande del mundo, compuesta por millones de computadoras interconectadas.  
+Para que funcione correctamente, se utilizan protocolos, que son conjuntos de reglas de comunicación.  
+Entre ellos, TCP/IP es uno de los más importantes, ya que define cómo los datos se dividen, transmiten y reconstruyen.  
+Cuando escribimos una dirección web, el sistema DNS se encarga de traducirla a una dirección IP para encontrar el servidor correspondiente.  
+
+La seguridad informática se ha vuelto una prioridad en la era digital.  
+Cada día, miles de ciberataques intentan robar información o dañar sistemas.  
+Para protegerse, se utilizan contraseñas seguras, cifrado de datos y sistemas de autenticación.  
+También existen antivirus, firewalls y técnicas como el doble factor de autenticación.  
+Sin embargo, la seguridad no depende solo de la tecnología, sino también del comportamiento responsable de los usuarios.  
+
+En los últimos años, la inteligencia artificial y el aprendizaje automático han revolucionado la industria.  
+Estas tecnologías permiten que las máquinas aprendan a partir de datos y realicen tareas que antes requerían inteligencia humana.  
+Ejemplos de esto son los asistentes virtuales, los sistemas de recomendación y los vehículos autónomos.  
+Aunque ofrecen grandes beneficios, también plantean desafíos éticos, como la privacidad y el uso responsable de los datos.  
+El futuro de la computación parece dirigirse hacia la automatización, la computación cuántica y dispositivos cada vez más pequeños y potentes.  
+
+La computación sigue creciendo y transformando la forma en que vivimos, trabajamos y nos comunicamos.  
+Comprender sus fundamentos no solo es útil, sino esencial en un mundo donde la tecnología está presente en cada aspecto de nuestra vida.  
+
+El bosque siempre había sido un lugar misterioso, pero esa mañana parecía distinto.  
+La niebla era tan espesa que los árboles apenas se distinguían unos de otros.  
+Lucía avanzaba con cuidado por el sendero cubierto de hojas húmedas.  
+Había escuchado historias sobre una cabaña abandonada, oculta entre los robles centenarios.  
+Nadie sabía quién la había construido ni por qué había sido olvidada.  
+
+Su abuela le había contado que, hace muchos años, un hombre solitario vivía allí.  
+No se sabía su nombre; solo lo llamaban “el guardián del bosque”.  
+Protegía a los animales, curaba plantas y hablaba poco con la gente del pueblo.  
+Un día desapareció sin dejar rastro, y la cabaña quedó vacía.  
+Desde entonces, algunos decían que, en noches de luna llena, se veía una luz en su ventana.  
+
+Lucía no creía en fantasmas, pero algo dentro de ella la impulsaba a seguir.  
+El silencio era inquietante; ni los pájaros se atrevían a cantar.  
+El crujido de una rama la hizo detenerse.  
+Miró a su alrededor, pero solo vio niebla y sombras.  
+Respiró hondo y continuó caminando, con el corazón acelerado.  
+
+Después de un largo rato, la encontró.  
+La cabaña estaba cubierta de enredaderas y musgo, como si el bosque intentara reclamarla.  
+Las ventanas estaban rotas, y la puerta colgaba de una sola bisagra.  
+Lucía se acercó despacio, empujó la puerta y un viejo olor a madera húmeda la envolvió.  
+Dentro, todo estaba en silencio.  
+
+Sobre una mesa polvorienta, había un cuaderno cerrado.  
+La tapa estaba agrietada, pero aún se podía leer una palabra: “Historias”.  
+Lucía lo tomó con cuidado y lo abrió.  
+Las páginas estaban llenas de dibujos de árboles, animales, estrellas y palabras escritas con letra elegante.  
+Eran relatos del bosque, de sus secretos, de sus miedos y de su belleza.  
+
+De pronto, una ráfaga de viento hizo que la puerta se cerrara de golpe.  
+Lucía se sobresaltó, pero no tuvo miedo.  
+Sintió, por primera vez, que no estaba sola.  
+Una luz tenue apareció en el rincón de la habitación, como la última brasa de una fogata.  
+No era amenazante, sino cálida, como si alguien invisible la observara con cariño.  
+
+—Gracias por volver —susurró una voz casi imperceptible.  
+Lucía no respondió.  
+Solo sonrió, cerró el cuaderno y lo sostuvo contra su pecho.  
+Salió de la cabaña lentamente, mientras la niebla comenzaba a disiparse.  
+El bosque ya no parecía silencioso; ahora respiraba, vivo y atento.  
+
+Desde ese día, Lucía volvió cada semana.  
+Limpiaba la cabaña, reparaba lo que podía y escribía nuevas historias en el cuaderno.  
+El pueblo comenzó a notar que los animales se acercaban más, que las flores crecían en abundancia.  
+Algunos decían que la niña se había convertido en la nueva guardiana del bosque.  
+Otros simplemente sonreían al verla pasar con su cuaderno bajo el brazo.  
+
+Nadie volvió a ver luces misteriosas por la noche.  
+Pero quien caminara por el bosque al amanecer, podía oír una melodía suave, como un susurro entre los árboles.  
+Una canción antigua, hecha de hojas, viento y memoria.  
+Y si prestaba atención, podía sentir que el bosque, de alguna manera, le daba la bienvenida.  
+Como si hubiera estado esperando todo ese tiempo.  

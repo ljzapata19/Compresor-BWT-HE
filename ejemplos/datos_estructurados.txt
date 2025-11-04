@@ -1,0 +1,23 @@
+USUARIO,EMAIL,TELEFONO,CIUDAD,PAIS
+Juan Pérez,juan.perez@email.com,+34-123-456-789,Madrid,España
+María García,maria.garcia@email.com,+34-987-654-321,Barcelona,España
+Carlos López,carlos.lopez@email.com,+1-555-123-4567,Nueva York,USA
+Ana Martínez,ana.martinez@email.com,+44-20-7946-0958,Londres,Reino Unido
+Pedro Sánchez,pedro.sanchez@email.com,+34-911-222-333,Sevilla,España
+Laura Fernández,laura.fernandez@email.com,+34-944-555-666,Bilbao,España
+David González,david.gonzalez@email.com,+1-555-987-6543,Los Angeles,USA
+Sofía Rodríguez,sofia.rodriguez@email.com,+34-963-777-888,Valencia,España
+Miguel Torres,miguel.torres@email.com,+49-30-12345678,Berlin,Alemania
+Elena Ramírez,elena.ramirez@email.com,+34-985-999-000,Oviedo,España
+
+PRODUCTO,PRECIO,CATEGORIA,STOCK
+Laptop Gaming,1299.99,Electrónica,25
+Smartphone Flagship,899.99,Electrónica,50
+Auriculares Bluetooth,199.99,Audio,100
+Tablet 10 pulgadas,449.99,Electrónica,75
+Monitor 4K,599.99,Electrónica,30
+Teclado Mecánico,129.99,Periféricos,80
+Ratón Gaming,79.99,Periféricos,120
+Silla Oficina,299.99,Muebles,15
+Escritorio Madera,199.99,Muebles,20
+Impresora Láser,349.99,Oficina,40
